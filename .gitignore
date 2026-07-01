@@ -1,0 +1,51 @@
+# ── Entorno virtual ────────────────────────────────────────────
+venv/
+env/
+.env
+.venv/
+
+# ── Variables de entorno / secretos ────────────────────────────
+.env
+*.env
+local_settings.py
+
+# ── Base de datos local ─────────────────────────────────────────
+db.sqlite3
+*.sqlite3
+
+# ── Cache de Python ────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Archivos de migraciones generados (mantener __init__.py) ───
+# Descomenta si NO quieres subir migraciones al repo:
+# */migrations/0*.py
+
+# ── Archivos estáticos recolectados ────────────────────────────
+staticfiles/
+static_root/
+mediafiles/
+media/
+
+# ── IDEs ────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.iml
+
+# ── Sistema operativo ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Pytest / cobertura ──────────────────────────────────────────
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
